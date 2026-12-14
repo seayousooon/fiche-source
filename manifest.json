@@ -8,6 +8,12 @@
   ],
   "action": {
     "default_title": "Fiche source",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "icons": {
+    "48": "icon.png"
   }
 }

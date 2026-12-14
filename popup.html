@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche source</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      box-sizing: border-box;
+      background: #ffffff;
+      color: #222222;
+    }
+    h1 { font-size: 18px; margin: 0 0 16px; }
+    .label { font-weight: bold; margin: 12px 0 6px; }
+    .value {
+      background: #f2f2f2;
+      border: 1px solid #dddddd;
+      border-radius: 4px;
+      padding: 10px;
+      overflow-wrap: anywhere;
+      white-space: pre-wrap;
+      user-select: text;
+    }
+    #message { font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
+  </style>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <h1>Fiche source</h1>
+  <div class="label">Titre</div>
+  <div id="titre" class="value">—</div>
+  <div class="label">Domaine</div>
+  <div id="domaine" class="value">—</div>
+  <p id="message" role="status"></p>
+</body>
+</html>
